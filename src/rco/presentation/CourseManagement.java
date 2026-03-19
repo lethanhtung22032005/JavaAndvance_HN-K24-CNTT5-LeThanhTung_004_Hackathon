@@ -10,7 +10,7 @@ public class CourseManagement {
         CourseBusiness service = CourseBusiness.getInstance();
 
         while (true) {
-            System.out.println("**************QUẢN LÝ KHÓA HỌC**************");
+            System.out.println("**************QUẢN LÝ KHÓA HỌC***************");
             System.out.println("1. Hiện thị danh sách toàn bộ khóa học");
             System.out.println("2. Thêm mới khóa học");
             System.out.println("3. Cập nhật thông tin khóa học theo mã");
